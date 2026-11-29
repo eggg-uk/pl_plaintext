@@ -1,4 +1,4 @@
-Last run started : 29 Nov 2026 07:59:08
+Last run started : 29 Nov 2026 17:12:12
 
 Past week: Gameweek 1, Deadline: 21 Aug 2026 18:30 
 Fri 21st Aug 20:00 Arsenal VS Coventry City (3-0)
@@ -137,12 +137,12 @@ Fri 27th Nov 20:00 Nott'm Forest VS Chelsea (3-2)
 Sat 28th Nov 15:00 Leeds VS Coventry City (3-0)
 Sat 28th Nov 15:00 Man Utd VS Brentford (0-4)
 Sat 28th Nov 17:30 Ipswich Town VS Aston Villa (2-2)
-Sun 29th Nov 12:00 Everton VS Liverpool
-Sun 29th Nov 14:05 Brighton VS Newcastle
-Sun 29th Nov 14:05 Crystal Palace VS Hull City
-Sun 29th Nov 14:05 Fulham VS Bournemouth
-Sun 29th Nov 14:05 Sunderland VS Spurs
-Sun 29th Nov 16:30 Arsenal VS Man City
+Sun 29th Nov 12:00 Everton VS Liverpool (1-1)
+Sun 29th Nov 14:05 Brighton VS Newcastle (0-1)
+Sun 29th Nov 14:05 Crystal Palace VS Hull City (2-3)
+Sun 29th Nov 14:05 Fulham VS Bournemouth (1-2)
+Sun 29th Nov 14:05 Sunderland VS Spurs (0-2)
+Sun 29th Nov 16:30 Arsenal VS Man City (0-1)
 
 Next week: Gameweek 13, Deadline: 01 Dec 2026 18:30 
 Tue 1st Dec 20:00 Coventry City VS Ipswich Town
@@ -456,5 +456,5 @@ Sun 30th May 16:00 Liverpool VS Bournemouth
 Sun 30th May 16:00 Man Utd VS Fulham
 Sun 30th May 16:00 Sunderland VS Man City
 
-Last run ended : 29 Nov 2026 07:59:08
+Last run ended : 29 Nov 2026 17:12:12
 
