@@ -1,4 +1,4 @@
-Last run started : 22 Dec 2026 12:09:58
+Last run started : 22 Dec 2026 19:40:08
 
 Past week: Gameweek 1, Deadline: 21 Aug 2026 18:30 
 Fri 21st Aug 20:00 Arsenal VS Coventry City (3-0)
@@ -276,53 +276,53 @@ Sun 31st Jan 14:00 Spurs VS Sunderland
 Sun 31st Jan 16:30 Man City VS Arsenal
 Mon 1st Feb 20:00 Brentford VS Man Utd
 
-Future week: Gameweek 24, Deadline: 06 Feb 2027 13:30 
-Sat 6th Feb 15:00 Arsenal VS Liverpool
+Future week: Gameweek 24, Deadline: 05 Feb 2027 18:30 
+Fri 5th Feb 20:00 Leeds VS Bournemouth
+Sat 6th Feb 12:30 Ipswich Town VS Spurs
 Sat 6th Feb 15:00 Brighton VS Hull City
 Sat 6th Feb 15:00 Crystal Palace VS Coventry City
-Sat 6th Feb 15:00 Everton VS Newcastle
-Sat 6th Feb 15:00 Fulham VS Man City
-Sat 6th Feb 15:00 Ipswich Town VS Spurs
-Sat 6th Feb 15:00 Leeds VS Bournemouth
-Sat 6th Feb 15:00 Man Utd VS Chelsea
 Sat 6th Feb 15:00 Nott'm Forest VS Brentford
 Sat 6th Feb 15:00 Sunderland VS Aston Villa
+Sat 6th Feb 17:30 Man Utd VS Chelsea
+Sun 7th Feb 14:00 Everton VS Newcastle
+Sun 7th Feb 14:00 Fulham VS Man City
+Sun 7th Feb 16:30 Arsenal VS Liverpool
 
-Future week: Gameweek 25, Deadline: 10 Feb 2027 18:30 
-Wed 10th Feb 20:00 Aston Villa VS Bournemouth
-Wed 10th Feb 20:00 Coventry City VS Liverpool
-Wed 10th Feb 20:00 Crystal Palace VS Brentford
-Wed 10th Feb 20:00 Everton VS Leeds
-Wed 10th Feb 20:00 Fulham VS Nott'm Forest
-Wed 10th Feb 20:00 Hull City VS Sunderland
-Wed 10th Feb 20:00 Ipswich Town VS Arsenal
-Wed 10th Feb 20:00 Man Utd VS Brighton
-Wed 10th Feb 20:00 Newcastle VS Chelsea
-Wed 10th Feb 20:00 Spurs VS Man City
+Future week: Gameweek 25, Deadline: 09 Feb 2027 18:00 
+Tue 9th Feb 19:30 Aston Villa VS Bournemouth
+Tue 9th Feb 19:30 Crystal Palace VS Brentford
+Tue 9th Feb 19:30 Hull City VS Sunderland
+Tue 9th Feb 20:15 Man Utd VS Brighton
+Wed 10th Feb 19:30 Coventry City VS Liverpool
+Wed 10th Feb 19:30 Everton VS Leeds
+Wed 10th Feb 19:30 Fulham VS Nott'm Forest
+Wed 10th Feb 19:30 Newcastle VS Chelsea
+Wed 10th Feb 20:15 Spurs VS Man City
+Thu 11th Feb 20:00 Ipswich Town VS Arsenal
 
-Future week: Gameweek 26, Deadline: 20 Feb 2027 13:30 
-Sat 20th Feb 15:00 Arsenal VS Fulham
+Future week: Gameweek 26, Deadline: 20 Feb 2027 11:00 
+Sat 20th Feb 12:30 Arsenal VS Fulham
 Sat 20th Feb 15:00 Bournemouth VS Crystal Palace
 Sat 20th Feb 15:00 Brentford VS Coventry City
-Sat 20th Feb 15:00 Brighton VS Spurs
 Sat 20th Feb 15:00 Chelsea VS Ipswich Town
 Sat 20th Feb 15:00 Leeds VS Aston Villa
-Sat 20th Feb 15:00 Liverpool VS Hull City
-Sat 20th Feb 15:00 Man City VS Newcastle
-Sat 20th Feb 15:00 Nott'm Forest VS Man Utd
 Sat 20th Feb 15:00 Sunderland VS Everton
+Sat 20th Feb 17:30 Man City VS Newcastle
+Sun 21st Feb 14:00 Liverpool VS Hull City
+Sun 21st Feb 16:30 Nott'm Forest VS Man Utd
+Mon 22nd Feb 20:00 Brighton VS Spurs
 
-Future week: Gameweek 27, Deadline: 27 Feb 2027 13:30 
-Sat 27th Feb 15:00 Aston Villa VS Chelsea
+Future week: Gameweek 27, Deadline: 26 Feb 2027 18:30 
+Fri 26th Feb 20:00 Fulham VS Leeds
+Sat 27th Feb 12:30 Hull City VS Man City
 Sat 27th Feb 15:00 Coventry City VS Bournemouth
 Sat 27th Feb 15:00 Crystal Palace VS Sunderland
 Sat 27th Feb 15:00 Everton VS Nott'm Forest
-Sat 27th Feb 15:00 Fulham VS Leeds
-Sat 27th Feb 15:00 Hull City VS Man City
 Sat 27th Feb 15:00 Ipswich Town VS Brighton
-Sat 27th Feb 15:00 Man Utd VS Arsenal
 Sat 27th Feb 15:00 Newcastle VS Brentford
-Sat 27th Feb 15:00 Spurs VS Liverpool
+Sat 27th Feb 17:30 Spurs VS Liverpool
+Sun 28th Feb 14:00 Aston Villa VS Chelsea
+Sun 28th Feb 16:30 Man Utd VS Arsenal
 
 Future week: Gameweek 28, Deadline: 03 Mar 2027 18:30 
 Wed 3rd Mar 20:00 Arsenal VS Crystal Palace
@@ -456,5 +456,5 @@ Sun 30th May 16:00 Liverpool VS Bournemouth
 Sun 30th May 16:00 Man Utd VS Fulham
 Sun 30th May 16:00 Sunderland VS Man City
 
-Last run ended : 22 Dec 2026 12:09:58
+Last run ended : 22 Dec 2026 19:40:08
 
